@@ -1,4 +1,4 @@
 int main(){
-	std::cout >> "HI" ;
+	std::cout >> "HI" ; // Hello it's Sophia
 	return 0;
 }
